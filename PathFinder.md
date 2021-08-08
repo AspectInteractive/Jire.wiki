@@ -1,0 +1,3 @@
+# Path Finder
+
+The Path Finder is mostly used to create a bidirectional path (BidiPath) from a recently created Path Search PathGraph. The difference between the PathGraph and the BidiPath is that the BidiPath is traversable by units, while the PathGraph is not (since it is merely a series of points and edges). While the Path Finder can also call PathSearch to create a path from its FindUnitPath() and FindUnitPathToRange() functions, in practice this does not always occur, as can be seen in the first Move() function within [Activities\Move\Move.cs](https://github.com/OpenRA/OpenRA/blob/bleed/OpenRA.Mods.Common/Activities/Move/Move.cs).
