@@ -1,0 +1,3 @@
+# Locomotor
+
+The Locomotor trait defines the traversability of each cell on a given map, as well as the cost of this traversal. This includes using a customLayerBlockingCache for each layer of terrain, where a CellFlag with the player's bit mask is set when the player is occupying a given cell for a given layer of terrain (usually ground, but can be the sub-terranian layer for example). Similarly, CellFlag.HasFreeSpace is used when the cell is vacant, and CellFlag.HasFreeSubCell is used when a SubCell within the cell is vacant.
