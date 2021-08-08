@@ -1,0 +1,3 @@
+# Path Search
+
+The Path Search module recursively loops through a set of connections via the Expand() function. These come from an OpenQueue (which is a [PriorityQueue](https://github.com/OpenRA/OpenRA/blob/bleed/OpenRA.Game/Primitives/PriorityQueue.cs)), which is built by the [PathGraph.cs](PathGraph) module one movement step at a time. This forms a path object IPathSearch, that is later used to construct a bi-directional path (BidiPath) for a unit to traverse on.
