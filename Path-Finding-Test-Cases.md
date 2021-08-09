@@ -30,6 +30,6 @@ Current Status: To Do
 
 Current Status: To Do
 
-8. Repeat all of the above test cases with a group of allied units rather than a single unit.**
+**8. Repeat all of the above test cases with a group of allied units rather than a single unit.**
 
 Current Status: To Do
