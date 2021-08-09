@@ -4,7 +4,7 @@ The below test cases must be met in order for the Path Finding Algorithm to be d
 
 **1. Move a unit from a point A to point B across a single plain with no obstacles in the way.**
 
-Current Status: <span style="color:blue">To Do</span>
+Current Status: <font color="red">To Do</font>
 
 2. Move a unit from a point A to point B across a single plain with a building in the way.
 
