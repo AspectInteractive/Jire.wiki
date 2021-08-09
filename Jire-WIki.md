@@ -1,0 +1,1 @@
+Welcome to the Jire wiki! Below you will find documentation on the many aspects of this project.
