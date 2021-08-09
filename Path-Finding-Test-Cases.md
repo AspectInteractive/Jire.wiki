@@ -3,6 +3,7 @@
 The below test cases must be met in order for the Path Finding Algorithm to be deemed successful. They are to be completed in order.
 
 **1. Move a unit from a point A to point B across a single plain with no obstacles in the way.**
+
 Current Status:
 
 2. Move a unit from a point A to point B across a single plain with a building in the way.
