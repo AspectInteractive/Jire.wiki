@@ -1,7 +1,5 @@
 The Issue Order Algorithm consists of the below modules:
 
-The Path Finding Algorithm is predominantly composed of the below modules, among others. The below documentation outlines key modules and their responsibilities within the algorithm
-
 ### OpenRA.Game\Orders\UnitOrderGenerator.cs
 
 | Function Name | Function Description |
