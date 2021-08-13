@@ -7,7 +7,7 @@ The Path Finding Algorithm is predominantly composed of the below modules, among
 | Function Name | Function Description |
 |---|---|
 | GetCursor() | Function used for determining which cursor to show to the player |
-| OrderForUnit() | Main function for issuing an order to a unit, using the actor and mouse input |
+| OrderForUnit() | Function for retrieving the list of orders available upon a right click with the current modifiers (Ctrl, Shift, Alt). Returns the orders in a UnitOrderResult object that is used by Order() to issue the correct order. |
 
 
 ### OpenRA.Mods.Common\Orders\OrderGenerator.cs
