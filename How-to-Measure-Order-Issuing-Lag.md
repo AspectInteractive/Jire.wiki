@@ -20,7 +20,7 @@ The process is quite simple and can be done in a variety of ways. For our approa
 
 > * _TIP: You can enter the command /terrain-geometry to see the terrain grid, as well as which cell your mouse is over, to ensure the orders you issue are of similar distance apart for example_
 
-5. Close the game but do not close the console. First copy the entire text block from the last "Path created at .." to the first "Order issued at.." to your clipboard, then paste it into either sheet "Test1" or "Test2" at cell B3 in the aforementioned Excel template. The formulas in columns A and C will update, and your average order issue lag will show in cell C1.
+5. Close the game but do not close the console. First copy the entire text block from the last "Path created at .." to the first "Order issued at.." within the console to your clipboard, then paste it into either sheet "Test1" or "Test2" at cell B3 in the aforementioned Excel template. The formulas in columns A and C will update, and your average order issue lag will appear in cell C1.
 
 6. (Optional) If you want to compare the issue lag from two versions of the game, you can repeat the above process, only paste your resulting data in the opposite sheet to the one you initially pasted the data in (e.g. Test2 if you initially used Test1). Then the "comparison" sheet will provide the delta between the two averages, showing which version is faster.
 
