@@ -18,7 +18,7 @@ The process is quite simple and can be done in a variety of ways. For our approa
 
 4. Once in the game, you must carefully issue orders to your unit, making sure it is fully stopped before issuing the next order (to speed up the process you can stop the unit prematurely by pressing S after issuing the move command). This is important, since while your unit is moving orders can still be issued, but path creation will be delayed until the unit is stationary again, due to units not being able to change direction mid-way between cells. 
 
-> * _TIP: You can enter the command /terrain-geometry to see the terrain grid, as well as which cell your mouse is over, to ensure the orders you issue are_
+> * _TIP: You can enter the command /terrain-geometry to see the terrain grid, as well as which cell your mouse is over, to ensure the orders you issue are of similar distance apart for example_
 
 5. Close the game but do not close the console. First copy the entire text block from the last "Path created at .." to the first "Order issued at.." to your clipboard, then paste it into either sheet "Test1" or "Test2" at cell B3 in the aforementioned Excel template. The formulas in columns A and C will update, and your average order issue lag will show in cell C1.
 
