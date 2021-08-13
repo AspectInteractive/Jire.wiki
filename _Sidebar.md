@@ -4,3 +4,5 @@
 * [Issue Order Algorithm](Issue-Order-Algorithm)
 
 # [Path Finding Test Cases](Path-Finding-Test-Cases)
+
+# [Measuring Order Issuing Lag](order-issue-lag)
