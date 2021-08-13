@@ -30,6 +30,11 @@ The Path Finding Algorithm is predominantly composed of the below modules, among
 |---|---|
 | IResolveOrder.ResolveOrder() | Part of the IResolveOrder interface (as Mobile is a trait of type IResolveOrder). Queues a move via the QueueActivity function within the Actor class (Actor.cs). Setting the currentActivity enables moving to occur within the Tick() of the Actor (represents a single game tick). |
 
+### OpenRA.Mods.Common\Orders\ActivityUtils.cs
+| Function Name | Function Description |
+|---|---|
+| RunActivity() | Part of the IResolveOrder interface (as Mobile is a trait of type IResolveOrder). Queues a move via the QueueActivity function within the Actor class (Actor.cs). Setting the currentActivity enables moving to occur within the Tick() of the Actor (represents a single game tick). |
+
 
 ### OpenRA.Mods.Common\Orders\OrderGenerator.cs
 ### OpenRA.Mods.Common\Traits\AttackMove.cs
