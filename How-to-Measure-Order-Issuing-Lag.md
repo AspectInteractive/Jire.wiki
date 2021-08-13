@@ -4,11 +4,11 @@ The process is quite simple and can be done in a variety of ways. For our approa
 
 1. The below line should be placed within the Order() function in OpenRA.Game\Orders\UnitOrderGenerator.cs, before all the existing lines of code (though it can be at the end as well, as the difference is too small to be measurable).
 
-* System.Console.WriteLine("Order issued at " + (System.DateTime.Now.Ticks / System.TimeSpan.TicksPerMillisecond));
+* `System.Console.WriteLine("Order issued at " + (System.DateTime.Now.Ticks / System.TimeSpan.TicksPerMillisecond));`
 
 2. The below line should be placed within the EvalPath() function in OpenRA.Mods.Common\Activities\Move\Move.cs, *after8 the getPath function call line, but before the return statement.
 
-* System.Console.WriteLine("Path created at " + (System.DateTime.Now.Ticks / System.TimeSpan.TicksPerMillisecond)); 
+* `System.Console.WriteLine("Path created at " + (System.DateTime.Now.Ticks / System.TimeSpan.TicksPerMillisecond));`
 
 3. Run the game normally and enter the map editor via the "Extras" section. Find a two player map, delete the second player's spawn location (so there is only one player), and save the map with a slightly different name (e.g. append '_1player' to the end). This will now be a 1-player map, in order to prevent the Computer player from clogging up our console with orders being issued.
 
