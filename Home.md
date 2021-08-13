@@ -1,1 +1,1 @@
-Welcome to the Jire wiki!
+Welcome to the Jire wiki! Please use the links in the side bar to the right to navigate through the different sections.
