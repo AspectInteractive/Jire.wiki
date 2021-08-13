@@ -14,7 +14,7 @@ The process is quite simple and can be done in a variety of ways. For our approa
 
 4. You are now ready to start saving timestamps from the game. First download and open [this Excel template](https://www.dropbox.com/s/upi4xpbfvmzvloz/PathCreation_TimeDeltaCalculator.xlsx?dl=0) that I prepared for calculating the time delta between an order being issued and a path being created (i.e. the order issue lag). Delete the existing data in column B from cell B3 onwards in sheets Test1 and Test2.
 
-3. Next run the game with the **Launch.Map=\<map-path-or-uid\>** parameter, using the map path or UID of the 1-player map you just created.
+3. Next run the game via command line or an IDE such as Visual Studio, with the **Launch.Map=\<map-path-or-uid\>** parameter, using the map path or UID of the 1-player map you just created.
 
 4. Once in the game, you must carefully issue orders to your unit, making sure it is fully stopped before issuing the next order (to speed up the process you can stop the unit prematurely by pressing S after issuing the move command). This is important, since while your unit is moving orders can still be issued, but path creation will be delayed until the unit is stationary again, due to units not being able to change direction mid-way between cells. 
 
