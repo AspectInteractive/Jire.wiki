@@ -21,7 +21,15 @@ The Path Finding Algorithm is predominantly composed of the below modules, among
 
 | Function Name | Function Description |
 |---|---|
-| ProcessOrder() | The main order processing function, via the 'default' case which calls the "ResolveOrder" function |
+| ProcessOrder() | The main order processing function for actors. Uses resolveOrders, which is an array of resolveOrdersList, which contains a list of all traits that are of type IResolveOrder, that exist upon the class being instantiated |
+| QueueActivity() | Called by IResolveOrder.ResolveOrder within the Mobile trait (Mobile.cs). Either sets the CurrentActivity to the order being issued, or queues it up if CurrentActivity is occupied. |
+| Tick() | Runs the currentActivity (see IResolveOrder.ResolveOrder() from the Mobile.cs table). |
+
+### OpenRA.Mods.Common\Orders\Mobile.cs
+| Function Name | Function Description |
+|---|---|
+| IResolveOrder.ResolveOrder() | Part of the IResolveOrder interface (as Mobile is a trait of type IResolveOrder). Queues a move via the QueueActivity function within the Actor class (Actor.cs). Setting the currentActivity enables moving to occur within the Tick() of the Actor (represents a single game tick). |
+
 
 ### OpenRA.Mods.Common\Orders\OrderGenerator.cs
 ### OpenRA.Mods.Common\Traits\AttackMove.cs
