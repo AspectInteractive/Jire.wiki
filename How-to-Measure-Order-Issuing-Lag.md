@@ -2,11 +2,11 @@ This is a simple guide to measuring order issuing lag, aka input lag when issuin
 
 The process is quite simple and can be done in a variety of ways. For our approach, only two lines of code need to be added, as shown below:
 
-1. The below line should be placed within the Order() function in OpenRA.Game\Orders\UnitOrderGenerator.cs, before all the existing lines of code (though it can be at the end as well, as the difference is too small to be measurable).
+1. The below line should be placed within the **Order()** function in OpenRA.Game\Orders\UnitOrderGenerator.cs, before all the existing lines of code (though it can be at the end as well, as the difference is too small to be measurable).
 
 * `System.Console.WriteLine("Order issued at " + (System.DateTime.Now.Ticks / System.TimeSpan.TicksPerMillisecond));`
 
-2. The below line should be placed within the EvalPath() function in OpenRA.Mods.Common\Activities\Move\Move.cs, *after8 the getPath function call line, but before the return statement.
+2. The below line should be placed within the **EvalPath()** function in OpenRA.Mods.Common\Activities\Move\Move.cs, *after8 the getPath function call line, but before the return statement.
 
 * `System.Console.WriteLine("Path created at " + (System.DateTime.Now.Ticks / System.TimeSpan.TicksPerMillisecond));`
 
