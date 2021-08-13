@@ -37,6 +37,7 @@ The Issue Order Algorithm consists of the below modules:
 | Function Name | Function Description |
 |---|---|
 | OnFirstRun() | Called by the game tick function Tick() within the ActivityUtils.cs module. OnFirstRun() as a general function is the first executable action to be taken upon a command becoming live in the game. For the Move command specificially, it locates the nearest movable cell and checks whether the cell is enterable. |
+| EvalPath() | Calls getPath(), which runs a PathSearch from the unit to a given cell or unit. The precise implementation of getPath() depends on the Move being issued, and is created upon the creation of the Move() class |
 
 ### OpenRA.Mods.Common\Orders\OrderGenerator.cs
 ### OpenRA.Mods.Common\Traits\AttackMove.cs
