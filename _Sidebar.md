@@ -5,4 +5,4 @@
 
 # [Path Finding Test Cases](Path-Finding-Test-Cases)
 
-# [Measuring Order Issuing Lag](order-issue-lag)
+# [How to Measure Order Issuing Lag](how-to-measure-order-issue-lag)
