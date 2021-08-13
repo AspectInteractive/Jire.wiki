@@ -6,7 +6,7 @@ The process is quite simple and can be done in a variety of ways. For our approa
 
 * `System.Console.WriteLine("Order issued at " + (System.DateTime.Now.Ticks / System.TimeSpan.TicksPerMillisecond));`
 
-2. The below line should be placed within the **EvalPath()** function in OpenRA.Mods.Common\Activities\Move\Move.cs, *after8 the getPath function call line, but before the return statement.
+2. The below line should be placed within the **EvalPath()** function in OpenRA.Mods.Common\Activities\Move\Move.cs, *after* the getPath function call line, but before the return statement.
 
 * `System.Console.WriteLine("Path created at " + (System.DateTime.Now.Ticks / System.TimeSpan.TicksPerMillisecond));`
 
