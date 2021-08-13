@@ -33,6 +33,10 @@ The Issue Order Algorithm consists of the below modules:
 |---|---|
 | RunActivity() | Part of the IResolveOrder interface (as Mobile is a trait of type IResolveOrder). Queues a move via the QueueActivity function within the Actor class (Actor.cs). Setting the currentActivity enables moving to occur within the Tick() of the Actor (represents a single game tick). |
 
+### OpenRA.Mods.Common\Traits\Move.cs
+| Function Name | Function Description |
+|---|---|
+| OnFirstRun() | Called by the game tick function Tick() within the ActivityUtils.cs module. OnFirstRun() as a general function is the first executable action to be taken upon a command becoming live in the game. For the Move command specificially, it locates the nearest movable cell and checks whether the cell is enterable. |
 
 ### OpenRA.Mods.Common\Orders\OrderGenerator.cs
 ### OpenRA.Mods.Common\Traits\AttackMove.cs
