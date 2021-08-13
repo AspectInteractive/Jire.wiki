@@ -6,7 +6,7 @@ The Path Finding Algorithm is predominantly composed of the below modules, among
 
 | Function Name | Function Description |
 |---|---|
-| GetCursor() | The first function to be called upon issuing an order. This function receives as input the mouse input, world, a cell and a world pixel. |
+| GetCursor() | Function used for determining which cursor to show to the player |
 | | |
 
 
