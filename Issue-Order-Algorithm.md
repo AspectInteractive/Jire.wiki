@@ -39,7 +39,13 @@ The Issue Order Algorithm consists of the below modules:
 |---|---|
 | OnFirstRun() | Called by the game tick function Tick() within the ActivityUtils.cs module. OnFirstRun() as a general function is the first executable action to be taken upon a command becoming live in the game. For the Move command specificially, it locates the nearest movable cell and checks whether the cell is enterable. |
 | EvalPath() | Calls getPath(), which runs a PathSearch from the unit to a given cell or unit. The precise implementation of getPath() depends on the Move being issued, and is created upon the creation of the Move() class |
-| Tick() | Runs with every game tick, and moves the Actor/Unit along the path returned by the EvalPath() function. This is done via the QueueChild(new MoveFirstHalf(..)) function. |
+| Tick() | Runs with every game tick, and moves the Actor/Unit along the path returned by the EvalPath() function. This is done via the QueueChild(new MoveFirstHalf(..)) function, which instantiates MovePart, the moving aspect of the order. |
+
+### OpenRA.Mods.Common\Traits\Move.MovePart
+| Function Name | Function Description |
+|---|---|
+| MovePart | The constructor for this class sets the facing and rotational angle of the Actor, in preparation for movement. |
+| Tick() | The bulk of the MovePart function, this tick corresponds to a game tick, and moves the Actor/unit. |
 
 ### OpenRA.Mods.Common\Orders\OrderGenerator.cs
 ### OpenRA.Mods.Common\Traits\AttackMove.cs
