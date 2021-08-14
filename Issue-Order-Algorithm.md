@@ -45,7 +45,7 @@ The Issue Order Algorithm consists of the below modules:
 | Function Name | Function Description |
 |---|---|
 | MovePart | The constructor for this class sets the facing and rotational angle of the Actor, in preparation for movement. |
-| Tick() | The bulk of the MovePart function, this tick corresponds to a game tick, and moves the Actor/unit. |
+| Tick() | The bulk of the MovePart function, this tick corresponds to a game tick, and moves the Actor/unit by calling the SetCenterPosition() function in Mobile.cs. |
 
 ### OpenRA.Mods.Common\Orders\OrderGenerator.cs
 ### OpenRA.Mods.Common\Traits\AttackMove.cs
