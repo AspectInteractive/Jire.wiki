@@ -28,6 +28,8 @@ The Issue Order Algorithm consists of the below modules:
 |---|---|
 | IResolveOrder.ResolveOrder() | Part of the IResolveOrder interface (as Mobile is a trait of type IResolveOrder). Queues a move via the QueueActivity function within the Actor class (Actor.cs). Setting the currentActivity enables moving to occur within the Tick() of the Actor (represents a single game tick). |
 | SetLocation() | Sets the new location and updates the conditions for the unit, based on what conditions it adopts or loses in the new cell (e.g. movement penalty on rough terrain). This is done via the CustomLayerChange() function in OpenRA.Mods.Common\Traits\Conditions\GrantConditionOnLayer.cs |
+| SetCenterPosition() | Calls on the Worlds' UpdateMaps() function, which updates both the ScreenMap and ActorMap with the new position details. |
+
 
 ### OpenRA.Mods.Common\Orders\ActivityUtils.cs
 | Function Name | Function Description |
