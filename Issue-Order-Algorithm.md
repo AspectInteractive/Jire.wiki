@@ -41,7 +41,7 @@ The Issue Order Algorithm consists of the below modules:
 | EvalPath() | Calls getPath(), which runs a PathSearch from the unit to a given cell or unit. The precise implementation of getPath() depends on the Move being issued, and is created upon the creation of the Move() class |
 | Tick() | Runs with every game tick, and moves the Actor/Unit along the path returned by the EvalPath() function. This is done via the QueueChild(new MoveFirstHalf(..)) function, which instantiates MovePart, the moving aspect of the order. |
 
-### OpenRA.Mods.Common\Traits\Move.MovePart
+### OpenRA.Mods.Common\Traits\Move.cs - MovePart abstract class
 | Function Name | Function Description |
 |---|---|
 | MovePart | The constructor for this class sets the facing and rotational angle of the Actor, in preparation for movement. |
