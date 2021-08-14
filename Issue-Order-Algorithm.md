@@ -27,6 +27,7 @@ The Issue Order Algorithm consists of the below modules:
 | Function Name | Function Description |
 |---|---|
 | IResolveOrder.ResolveOrder() | Part of the IResolveOrder interface (as Mobile is a trait of type IResolveOrder). Queues a move via the QueueActivity function within the Actor class (Actor.cs). Setting the currentActivity enables moving to occur within the Tick() of the Actor (represents a single game tick). |
+| SetLocation() | Sets the new location and updates the conditions for the unit, based on what conditions it adopts or loses in the new cell (e.g. movement penalty on rough terrain). This is done via the CustomLayerChange() function in OpenRA.Mods.Common\Traits\Conditions\GrantConditionOnLayer.cs |
 
 ### OpenRA.Mods.Common\Orders\ActivityUtils.cs
 | Function Name | Function Description |
@@ -38,7 +39,7 @@ The Issue Order Algorithm consists of the below modules:
 |---|---|
 | OnFirstRun() | Called by the game tick function Tick() within the ActivityUtils.cs module. OnFirstRun() as a general function is the first executable action to be taken upon a command becoming live in the game. For the Move command specificially, it locates the nearest movable cell and checks whether the cell is enterable. |
 | EvalPath() | Calls getPath(), which runs a PathSearch from the unit to a given cell or unit. The precise implementation of getPath() depends on the Move being issued, and is created upon the creation of the Move() class |
-| Tick() | Runs with every game tick, and moves the Actor/Unit along the path returned by the EvalPath() function |
+| Tick() | Runs with every game tick, and moves the Actor/Unit along the path returned by the EvalPath() function. This is done via the QueueChild(new MoveFirstHalf(..)) function. |
 
 ### OpenRA.Mods.Common\Orders\OrderGenerator.cs
 ### OpenRA.Mods.Common\Traits\AttackMove.cs
