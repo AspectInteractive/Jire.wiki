@@ -15,6 +15,13 @@ The Issue Order Algorithm consists of the below modules:
 | ProcessOrder() | The main order processing function, via the 'default' case which calls the "ResolveOrder" function |
 | ResolveOrder() | Validates the subject and order is valid, then calls ResolveOrder() on the initiating Actor |
 
+### OpenRA.Game\Orders\WorldInteractionControllerWidget.cs
+
+| Function Name | Function Description |
+|---|---|
+| ApplyOrders() | Called by HandleMouseInput(). Generates an order, and loops through each order generated, calling IssueOrder(). |
+| IssueOrder() | Calls the order generator for each given order. |
+
 ### OpenRA.Mods.Common\Orders\Actor.cs
 
 | Function Name | Function Description |
