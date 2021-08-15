@@ -26,7 +26,6 @@ The Issue Order Algorithm consists of the below modules:
 
 | Function Name | Function Description |
 |---|---|
-| 
 | TryTick() | The main tick function, which decides when orders are to be sent |
 | SendOrders() | Sends orders for processing |
 | ProcessOrders() | Processes orders that have been sent |
