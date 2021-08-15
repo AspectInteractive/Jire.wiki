@@ -10,7 +10,7 @@ The process is quite simple and can be done in a variety of ways. For our approa
 
 * `System.Console.WriteLine("Path created at " + (System.DateTime.Now.Ticks / System.TimeSpan.TicksPerMillisecond));`
 
-3. Run the game normally and enter the map editor via the "Extras" section. Find a two player map, delete the second player's spawn location (so there is only one player), and save the map with a slightly different name (e.g. append '_1player' to the end). This will now be a 1-player map, in order to prevent the Computer player from clogging up our console with orders being issued.
+3. Build the solution with the above changes, then run the game normally and enter the map editor via the "Extras" section. Find a two player map, delete the second player's spawn location (so there is only one player), and save the map with a slightly different name (e.g. append '_1player' to the end). This will now be a 1-player map, in order to prevent the Computer player from clogging up our console with orders being issued.
 
 4. You are now ready to start saving timestamps from the game. First download and open [this Excel template](https://www.dropbox.com/s/upi4xpbfvmzvloz/PathCreation_TimeDeltaCalculator.xlsx?dl=0) that I prepared for calculating the time delta between an order being issued and a path being created (i.e. the order issue lag). Delete the existing data in column B from cell B3 onwards in sheets Test1 and Test2.
 
