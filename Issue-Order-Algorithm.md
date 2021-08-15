@@ -1,5 +1,12 @@
 The Issue Order Algorithm consists of the below modules:
 
+### OpenRA.Game\Game.cs
+
+| Function Name | Function Description |
+|---|---|
+| NetTickScale | Variable that appears to determine on which tick the net packets are sent/received. Should be set as low as possible (ideally 1) |
+
+
 ### OpenRA.Game\Orders\UnitOrderGenerator.cs
 
 | Function Name | Function Description |
@@ -14,6 +21,15 @@ The Issue Order Algorithm consists of the below modules:
 |---|---|
 | ProcessOrder() | The main order processing function, via the 'default' case which calls the "ResolveOrder" function |
 | ResolveOrder() | Validates the subject and order is valid, then calls ResolveOrder() on the initiating Actor |
+
+### OpenRA.Game\Network\OrderManager.cs
+
+| Function Name | Function Description |
+|---|---|
+| 
+| TryTick() | The main tick function, which decides when orders are to be sent |
+| SendOrders() | Sends orders for processing |
+| ProcessOrders() | Processes orders that have been sent |
 
 ### OpenRA.Game\Orders\WorldInteractionControllerWidget.cs
 
