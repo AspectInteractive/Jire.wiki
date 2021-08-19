@@ -14,6 +14,7 @@ The Issue Order Algorithm consists of the below modules:
 | GetCursor() | Function used for determining which cursor to show to the player |
 | OrderForUnit() | Function for retrieving the list of orders available upon a right click with the current modifiers (Ctrl, Shift, Alt). Returns the orders in a UnitOrderResult object that is used by Order() to issue the correct order. |
 | Order() | Selects the target and actor to create an order for, then uses OrderForUnit to find the appropriate order. Creates and returns the resulting order |
+| TargetForInput() | Used to generate the Target that will be assigned to a given order |
 
 ### OpenRA.Mods.Common\Orders\UnitOrders.cs
 
