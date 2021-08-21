@@ -70,8 +70,8 @@ The Issue Order Algorithm consists of the below modules:
 | Function Name | Function Description |
 |---|---|
 | MovePart | The constructor for this class sets the facing and rotational angle of the Actor, in preparation for movement. |
-| MoveFirstHalf | The first half of the movement. |
-| MoveSecondHalf | The second half of the movement. |
+| MoveFirstHalf : MovePart | The first half of the movement, called by QueueChild() in the Tick() function of the Move class. |
+| MoveSecondHalf : MovePart | The second half of the movement, called by the OnComplete() function of the MoveFirstHalf class. |
 | Tick() | The bulk of the MovePart function, this tick corresponds to a game tick, and moves the Actor/unit by calling the SetCenterPosition() function in Mobile.cs. |
 
 ### OpenRA.Mods.Common\Orders\OrderGenerator.cs
