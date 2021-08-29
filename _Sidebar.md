@@ -3,6 +3,8 @@
 * [Path Finding Algorithm](Path-Finding-Algorithm)
 * [Issue Order Algorithm](Issue-Order-Algorithm)
 
+# [Map logic](Map-Logic)
+
 # [Path Finding Test Cases](Path-Finding-Test-Cases)
 
 # [How to Measure Order Issuing Lag](How-to-Measure-Order-Issuing-Lag)
