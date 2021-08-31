@@ -2,7 +2,7 @@
 
 * [Path Finding Algorithm](Path-Finding-Algorithm)
 * [Issue Order Algorithm](Issue-Order-Algorithm)
-# [Maps](Maps)
+* [Maps](Maps)
 
 # [Map logic](Map-Logic)
 
