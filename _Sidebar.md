@@ -3,7 +3,7 @@
 * [Path Finding Algorithm](Path-Finding-Algorithm)
 * [Issue Order Algorithm](Issue-Order-Algorithm)
 * [Maps](Maps)
-* [Footprints](Footprints)
+* [Footprints](Footprints-And-Dimensions)
 * [Debugging](Debugging)
 
 # [Path Finding Test Cases](Path-Finding-Test-Cases)
