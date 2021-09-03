@@ -6,4 +6,8 @@ Dimensions define how many cells wide and tall the bounding rectangle of a build
 
 Footprints are used to determine the pathability of an object, and are repesented with x, X, and =. x and X are blocked, yet the capital X means the object is not targetable, while = means it is not blocked and can be pathed through
 
+# Sprite Size
+
+Sprites have a Size variable which is used by the RenderDebugGeometry() function. This however is purely for visualisation purposes.
+
 
