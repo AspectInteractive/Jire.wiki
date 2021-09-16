@@ -25,7 +25,5 @@ To squash commits, run `git rebase -i HEAD~n` where 'n' is the number of commits
 This requires SmartGit or similar, as you do *not* want to take changes that overwrite our changes. Please refer to https://github.com/OpenRA/OpenRA/wiki/Contributing for full details on how to do this. You will need to run the below commands
 
 `git fetch upstream
+
 git rebase upstream/bleed`
-
-
-# 
