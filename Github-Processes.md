@@ -27,3 +27,5 @@ This requires SmartGit or similar, as you do *not* want to take changes that ove
 `git fetch upstream`
 
 `git rebase upstream/bleed`
+
+Now you can try to push using `git push`, but most likely this will not work, so you will need to use SmartGit to make the changes, being careful not to overwrite any existing changes. Unfortunately there is no process for this, as it varies depending on what the changes are.
