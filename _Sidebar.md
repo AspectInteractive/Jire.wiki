@@ -7,6 +7,7 @@
 * [Maps](Maps)
 * [Footprints And Dimensions](Footprints-And-Dimensions)
 * [Debugging](Debugging)
+* [Sprite Facings](Sprite-Facings)
 
 # [Path Finding Test Cases](Path-Finding-Test-Cases)
 
